@@ -24,6 +24,8 @@ jednoštěrbinová
 dvouštěrbinová
 trojštěrbinová
 krügerova
+# oborový termín Fowlerova klapka, 28× cs-wiki (záznam ve skillu, 2026-10-13)
+fowlerova
 # země a místa mimo aspell-cs dikc (2026-10-13, kontrola textu o reaktorech)
 čína
 švédsko
@@ -54,3 +56,52 @@ diff
 θ
 ω
 µs
+dřevostavba
+dřevostavby
+dřevostavbě
+# zkratka měny, standardní mimo aspell dikci (poznámky Vytápění.md)
+kč
+# akronymia základní/umělecké školy, školní přehledy (cron bakalari, 2026-11)
+zš
+zuš
+# příjmení třídní učitelky ZŠ 3.B, 1. pád (zprávy Bakaláři)
+petrusová
+# příjmení pedagogů ZUŠ Úvaly/Český Brod (akce v Klasifikaci, 2026-12-02)
+haláček
+sasková
+# vlastní jméno žákyně Janovská Karolína, 3.B (2026-12-07)
+karolína
+# příjmení pedagogů ZUŠ (akce v Klasifikaci, 2026-12-09)
+hoskovcová
+varfolomeieva
+pohnánová
+# název akce ZUŠ (koncert Rybovka, Štolmíř), vlastní jméno
+rybovka
+# příjmení pedagožky ZUŠ (akce v Klasifikaci, 2026-12-14)
+přibylová
+novák
+händel
+# vlastní jména a termín ze zakázky Starjet (SECO, 2026-12-18)
+vinklář
+jiří
+jičín
+výklop
+šopík
+šopika
+vinkláře
+vianočná
+bratislavě
+šopíka
+# technické výrazy (Hermes diff, 2026-12-18)
+commit
+commitů
+tool
+toolů
+plugin
+pluginů
+subagent
+subagentů
+cron
+cronů
+vox
+bohemica
