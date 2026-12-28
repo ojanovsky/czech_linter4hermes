@@ -105,3 +105,4 @@ cron
 cronů
 vox
 bohemica
+buble
