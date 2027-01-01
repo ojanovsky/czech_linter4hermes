@@ -106,3 +106,10 @@ cronů
 vox
 bohemica
 buble
+tetróda — doklad: SSČ/kodex.cz
+pentóda — doklad: SSČ/kodex.cz
+heptóda — doklad: SSČ/kodex.cz
+októda — doklad: SSČ/kodex.cz
+kiloohm — doklad: SSČ/kodex.cz
+# název akce ZUŠ "Ivonin podkrovní koncert" (Klasifikace, 2027-01-01)
+ivonin
